@@ -1,0 +1,28 @@
+{
+  "name": "quiz-night",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A pub quiz on one BUSY Bar: two players buzz in, the host sees the answers on the back. Solo mode and offline questions too.",
+  "author": "Jacks0N23",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "node --test tests/quiz.test.ts",
+    "build": "busy-cli build",
+    "app:install": "busy-cli app install",
+    "app:uninstall": "busy-cli app uninstall",
+    "app:run": "busy-cli app run",
+    "app:stop": "busy-cli app stop"
+  },
+  "engines": {
+    "node": ">=24 <26"
+  },
+  "devDependencies": {
+    "@busy-app/cli": "^0.6.0",
+    "typescript": "~6.0.3",
+    "vite": "8.1.4"
+  },
+  "dependencies": {
+    "@busy-app/busy-lib": "^0.21.1"
+  }
+}

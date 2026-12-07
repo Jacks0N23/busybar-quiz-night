@@ -1,0 +1,70 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "mode": {
+      "type": "enum",
+      "label": "Mode (the wheel changes it on the title screen)",
+      "default": "duel",
+      "options": [
+        { "value": "duel", "label": "Duel: two players buzz in" },
+        { "value": "solo", "label": "Solo" }
+      ]
+    },
+    "category": {
+      "type": "enum",
+      "label": "Category",
+      "default": "0",
+      "options": [
+        { "value": "0", "label": "Any" },
+        { "value": "9", "label": "General Knowledge" },
+        { "value": "17", "label": "Science & Nature" },
+        { "value": "18", "label": "Computers" },
+        { "value": "22", "label": "Geography" },
+        { "value": "23", "label": "History" },
+        { "value": "21", "label": "Sports" },
+        { "value": "11", "label": "Film" },
+        { "value": "12", "label": "Music" },
+        { "value": "15", "label": "Video Games" },
+        { "value": "27", "label": "Animals" }
+      ]
+    },
+    "difficulty": {
+      "type": "enum",
+      "label": "Difficulty",
+      "default": "any",
+      "options": [
+        { "value": "any", "label": "Any" },
+        { "value": "easy", "label": "Easy" },
+        { "value": "medium", "label": "Medium" },
+        { "value": "hard", "label": "Hard" }
+      ]
+    },
+    "rounds": {
+      "type": "integer",
+      "label": "Questions per game",
+      "default": 10,
+      "min": 5,
+      "max": 30,
+      "step": 5
+    },
+    "seconds": {
+      "type": "integer",
+      "label": "Seconds per question",
+      "default": 20,
+      "min": 10,
+      "max": 60,
+      "step": 5
+    },
+    "online": {
+      "type": "boolean",
+      "label": "Download questions from Open Trivia DB (off: built-in pack only)",
+      "default": true
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Sounds",
+      "default": true
+    }
+  }
+}
